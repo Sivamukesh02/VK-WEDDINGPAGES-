@@ -1,0 +1,65 @@
+/* whole card is a link */
+.shop-card-link {
+  text-decoration: none;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.shop-card {
+  background-color: #ffffff;
+  color: #222222;
+  font-family: 'Poppins', sans-serif;
+  border-radius: 16px;
+  border: 1px solid #d4af37;
+  padding: 20px;
+  transition: transform 0.2s ease;
+}
+
+.shop-card:hover {
+  transform: translateY(-3px);
+}
+
+/* shop name */
+.shop-name {
+  color: #8b0a0a;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 0 0 10px 0;
+}
+
+/* location and rating row */
+.shop-meta {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 18px;
+}
+
+.shop-meta p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.shop-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.view-btn {
+  background-color: #8b0a0a;
+  color: #fff3e0;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.shop-contact {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}

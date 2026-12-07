@@ -1,0 +1,73 @@
+/* Poppins font (same as the catalog page) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.vendor-list-page {
+  background-color: #fffaf5;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* main heading */
+.page-title {
+  text-align: center;
+  color: #8b0a0a;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 20px 0;
+}
+
+.list-body {
+  display: flex;
+  gap: 30px;
+  flex: 1;
+  min-height: 0;
+}
+
+.left-image-box {
+  width: 35%;
+  margin-bottom: 10px;
+}
+
+.left-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.right-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.right-list::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .vendor-list-page {
+    height: auto;
+    padding: 20px 16px;
+  }
+
+  .list-body {
+    flex-direction: column;
+  }
+
+  .left-image-box {
+    width: 100%;
+    height: 220px;
+  }
+
+  .right-list {
+    overflow-y: visible;
+    padding-right: 0;
+  }
+}
